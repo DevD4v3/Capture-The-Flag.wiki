@@ -14,5 +14,5 @@ DELETE FROM players;
 ```
 To **export** the database use this command to get a backup:
 ```bash
-mysqldump -h localhost -u username -p -r gamemode > gamemode.sql
+mysqldump -h localhost -u username -p --routines gamemode > gamemode.sql
 ```
