@@ -1,5 +1,3 @@
-All the examples below will be on Ubuntu 20.04[x64] 
-
 The following commands must be used to execute the gamemode:
 ```
 sudo dpkg --add-architecture i386
